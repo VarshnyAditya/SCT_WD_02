@@ -39,8 +39,8 @@ Stopwatch/
 
 ## 📸 Screenshots
 
-![Home](image\img1.png)
-![Running](image\img2.png)
+![Home](image/img1.png)
+![Running](image/img2.png)
 
 ---
 
