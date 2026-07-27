@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    height: 500px;
+    width: 500px;
+    background-color: red;
+    text-align: center;
+    align-items: center;
+    padding-top: 80px;
+
+}

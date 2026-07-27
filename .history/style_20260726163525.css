@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    /* font-family: #FFFFFF; */
+    box-sizing: border-box;
+}
+body{
+    background:
+radial-gradient(circle at top left,#284cff55 0%,transparent 30%),
+radial-gradient(circle at bottom right,#284cff44 0%,transparent 35%),
+#0B1020;
+}
+h1{
+    font-style: 'Inter',sans-serif;
+    color: white;
+}
+h2{
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+    color: 
+}
+.box{
+    height: 300px;
+    width: 350px;
+    background-color: #151D31;
+    color: wheat;
+    text-align: center;
+    align-items: center;
+    /* padding: 50vh; */
+    margin: 15vh;
+    border: 2px solid #2A3553;
+    border-radius: 5px;
+    
+
+}
+button{
+    background-color: #3B82F6;
+}

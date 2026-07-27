@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    height: 300px;
+    width: 350px;
+    background-color: rgb(75, 63, 75);
+    text-align: center;
+    align-items: center;
+    /* padding: 50vh; */
+    margin: 15vh;
+    border: 2px solid black;
+    border-radius: 5px;
+
+}
